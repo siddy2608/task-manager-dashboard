@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tasks</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <div id="login-section" class="auth-container">
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1>Login</h1>
+        <p>Sign in to continue.</p>
+      </div>
+
+      <form id="login-form" class="auth-form" autocomplete="on">
+        <div class="form-group">
+          <label class="form-label" for="login-email">Email</label>
+          <input type="email" id="login-email" class="form-input" required autocomplete="email" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="login-password">Password</label>
+          <input type="password" id="login-password" class="form-input" required minlength="6" autocomplete="current-password" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Sign in</button>
+      </form>
+
+      <div class="auth-footer">
+        No account? <a href="#" id="show-register">Register</a>
+      </div>
+    </div>
+  </div>
+
+  <div id="register-section" class="auth-container hidden">
+    <div class="auth-card">
+      <div class="auth-header">
+        <h1>Register</h1>
+        <p>Create a new account.</p>
+      </div>
+
+      <form id="register-form" class="auth-form" autocomplete="on">
+        <div class="form-group">
+          <label class="form-label" for="register-name">Name</label>
+          <input type="text" id="register-name" class="form-input" required maxlength="50" autocomplete="name" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="register-email">Email</label>
+          <input type="email" id="register-email" class="form-input" required autocomplete="email" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="register-password">Password</label>
+          <input type="password" id="register-password" class="form-input" required minlength="6" autocomplete="new-password" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="register-confirm-password">Confirm password</label>
+          <input type="password" id="register-confirm-password" class="form-input" required minlength="6" autocomplete="new-password" />
+        </div>
+
+        <div class="form-group">
+          <label class="form-label" for="register-role">Role</label>
+          <select id="register-role" class="form-select">
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn btn-primary">Create account</button>
+      </form>
+
+      <div class="auth-footer">
+        Already registered? <a href="#" id="show-login">Sign in</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="/js/api.js"></script>
+  <script src="/js/auth.js"></script>
+</body>
+</html>
